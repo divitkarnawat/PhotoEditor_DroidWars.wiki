@@ -1,0 +1,1 @@
+[[https://github.com/divitkarnawat/PhotoEditor_DroidWars/blob/master/photo-editor-android-master/app/src/main/res/drawable/Screenshot_20180111-010059.png]]
